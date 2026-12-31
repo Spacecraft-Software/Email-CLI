@@ -101,10 +101,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     mainProgram = finalAttrs.pname;
     homepage = "https://github.com/pimalaya/${finalAttrs.pname}";
     changelog = "https://github.com/pimalaya/${finalAttrs.pname}/releases/tag/${finalAttrs.src.tag}";
-    license = with lib.licenses; [
-      asl20
-      mit
-    ];
+    license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [
       soywod
       yanganto
