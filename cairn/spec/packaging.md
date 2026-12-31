@@ -38,8 +38,8 @@ Himalaya SHALL build with Rust 1.92 or later, the version Cargo.toml's `rust-ver
 ### Requirement: Release profile
 The binary manifest SHALL carry the shared release profile (`lto = "fat"`, `codegen-units = 1`, `strip = "symbols"`, `panic = "abort"`) and omit the library-only manifest fields (the docs.rs metadata block, the documentation field, the no-std category).
 
-### Requirement: Licence
-Himalaya SHALL be dual-licensed MIT OR Apache-2.0, with no per-file headers.
+### Requirement: License
+The project as a whole SHALL be licensed GPL-3.0-or-later. The parts that came from Himalaya SHALL keep their MIT OR Apache-2.0 license and copyright notices, with both texts under LICENSES/. REUSE.toml SHALL cover every inherited file, with no per-file headers, and `reuse lint` SHALL pass. A file written here from scratch SHALL carry its own SPDX lines.
 
 ### Requirement: The sample ships beside the binary
 The Nix package SHALL install config.sample.toml as share/doc/himalaya/config.sample.toml, the release archives SHALL carry it with the share/ of the build they come from, and install.sh SHALL copy it to the same path under its prefix when the downloaded archive holds it, so the first-run welcome copies it rather than downloading it.

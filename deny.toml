@@ -28,6 +28,8 @@ allow = [
   "Unicode-3.0",
   "Zlib",
 ]
+# This program itself. Dependencies stay on the list above.
+exceptions = [{ allow = ["GPL-3.0-or-later"], crate = "himalaya" }]
 
 [advisories]
 # chrono is unmaintained, not vulnerable, with no maintained release to

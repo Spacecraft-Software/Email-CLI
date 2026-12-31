@@ -61,6 +61,7 @@ $ himalaya envelope search --json --sort newest-first from:alice date:2026-11-02
 - [Usage](#usage)
 - [Alternatives](#alternatives)
 - [AI policy](https://github.com/pimalaya/.github/blob/master/AI_POLICY.md)
+- [Project posture](#project-posture)
 - [License](#license)
 - [Social](#social)
 - [Contributing](./CONTRIBUTING.md)
@@ -361,12 +362,15 @@ himalaya mcp --allow-write
 - [mblaze](https://github.com/leahneukirchen/mblaze): Unix utilities over a Maildir, local mail only
 - [gog](https://gogcli.sh/): a Google Workspace CLI with JSON output, Gmail only for mail
 
+## Project posture
+
+Email-CLI is a personal hobby project of Spacecraft Software, a hard fork of [Himalaya](https://github.com/pimalaya/himalaya). It comes with no warranty and no promise of support; see [NOTICE.md](NOTICE.md). Suggestions and contributions are welcome, at the maintainer's discretion.
+
 ## License
 
-This project is licensed under either of:
+Email-CLI is licensed under the [GNU General Public License, version 3 or later](LICENSE). The parts that came from Himalaya also stay under [MIT](LICENSES/MIT.txt) or [Apache-2.0](LICENSES/Apache-2.0.txt), at your option. See [NOTICE.md](NOTICE.md) and [CREDITS.md](CREDITS.md).
 
-- [MIT license](LICENSE-MIT)
-- [Apache License, Version 2.0](LICENSE-APACHE)
+Maintained by Mohamed Hammad <Mohamed.Hammad@SpacecraftSoftware.org>.
 
 ## Social
 

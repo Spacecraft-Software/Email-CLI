@@ -52,3 +52,9 @@ gh workflow run tests.yml
 ```
 
 A release runs them by hand on the commit it tags, and tags it once they pass.
+
+## License of contributions
+
+By sending a contribution you agree that it is licensed under **GPL-3.0-or-later**, like the rest of
+the project. You keep your copyright, and there is no CLA. Sign off your commits (`git commit -s`)
+under the [Developer Certificate of Origin](https://developercertificate.org/).
