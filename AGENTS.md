@@ -35,3 +35,24 @@ Check the structure yourself against the strict rules (CAIRN.md §8): a discover
 ## Everything else
 
 For how this binary is built, where changes belong, and the Pimalaya standards it follows, read CONTRIBUTING.md and the src/lib.rs header (the crate's architecture document). Manual provider test reports live under cairn/spec/testing/.
+
+## Upstream fixes: monthly review
+
+This repository is a hard fork of <https://github.com/pimalaya/himalaya>. Upstream changes
+are never merged wholesale, and nothing is sent upstream without the maintainer's
+authorization (Steelbore Standard §6.4).
+
+Review upstream once a month:
+
+1. Fetch it: `git fetch --no-tags https://github.com/pimalaya/himalaya master`.
+2. List what is new since the last reviewed commit below:
+   `git log --oneline <last-reviewed>..FETCH_HEAD`.
+3. Pick security fixes, data-loss fixes, and mail-sync fixes. Leave features and
+   refactors unless the maintainer asks for them.
+4. On a branch, run `git cherry-pick -x <commit>` for each one, so the message names its
+   source. The new commits must be signed (§6.3). Run the tests, then open a pull request
+   in this repository.
+5. In the same pull request, update the two lines below, even when nothing was picked.
+
+- Last reviewed commit: `1e627341bea2962201ffc544c6e62d3a1c58cb64` (upstream 2026-12-26)
+- Last review date: 2026-12-31 (fork point; next review due 2027-01-31)
