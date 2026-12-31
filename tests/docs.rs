@@ -227,6 +227,7 @@ fn the_readme_sections_follow_the_cli_order() {
             "Configuration",
             "Usage",
             "Alternatives",
+            "Project posture",
             "License",
             "Social",
             "Sponsoring",
